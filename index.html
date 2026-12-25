@@ -1,80 +1,35 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Privacy Policy for the TNCSOA Thiruvannamalai District member portal.">
-<title>Privacy Policy | TNCSOA Thiruvannamalai District</title>
-<style>
-:root{color-scheme:light;--green:#124c3b;--gold:#b99a50;--ink:#24312d;--muted:#5e6b66;--paper:#f7f8f4}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}
-header{background:linear-gradient(135deg,#0d392d,#175744);color:white;padding:42px 20px;border-bottom:5px solid var(--gold)}
-header .wrap,main{max-width:900px;margin:auto}header p{margin:8px 0 0;color:#e6eee9}h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.2;margin:0}main{background:white;margin:28px auto;padding:clamp(22px,4vw,44px);border:1px solid #e2e7e1;border-radius:14px;box-shadow:0 8px 28px #163c2b0d}
-h2{font-size:1.2rem;color:var(--green);margin:30px 0 8px}p,li{max-width:78ch}a{color:#145d49}small,.muted{color:var(--muted)}.notice{background:#f3f6f1;border-left:4px solid var(--gold);padding:14px 18px;border-radius:6px}.date{font-weight:600;color:var(--muted)}footer{text-align:center;color:var(--muted);padding:0 20px 32px;font-size:.9rem}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Official website of the Tamil Nadu Co-operative Subordinate Officers Association, Thiruvannamalai District.">
+  <title>TNCSOA Thiruvannamalai District</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#f5f7f3;color:#26352f;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+    header{background:#124c3b;color:#fff;padding:56px 20px;text-align:center;border-bottom:5px solid #b99a50}
+    main{max-width:760px;margin:36px auto;padding:32px 24px;background:#fff;border:1px solid #e1e7e1;border-radius:14px;text-align:center}
+    h1{margin:0;font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.2}h2{color:#124c3b;margin-top:0}
+    p{color:#53635b}.links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:24px 0}
+    a{display:inline-block;padding:11px 18px;border-radius:8px;background:#124c3b;color:#fff;text-decoration:none;font-weight:600}
+    a.secondary{background:#eef3ef;color:#124c3b;border:1px solid #cbd9cf}
+    footer{text-align:center;color:#65736c;padding:0 20px 30px;font-size:.9rem}
+  </style>
 </head>
 <body>
-<header><div class="wrap"><h1>Privacy Policy</h1><p>Tamil Nadu Co-operative Subordinate Officers Association (TNCSOA) — Thiruvannamalai District Member Portal</p></div></header>
-<main>
-<p class="date">Last updated: 25 December 2026</p>
-<p>This Privacy Policy explains how the TNCSOA Thiruvannamalai District member portal and its related Android/PWA experience (the “Portal”) collect, use, store and disclose information. The Portal is intended for association membership administration and member communication.</p>
-<div class="notice"><strong>Important:</strong> The Portal is an association service, not a government department service. Please provide accurate information and only upload documents or photographs that you are authorised to share.</div>
-
-<h2>1. Who is responsible for your information?</h2>
-<p>The organisation responsible for the Portal is the Tamil Nadu Co-operative Subordinate Officers Association (TNCSOA), Thiruvannamalai District (“the Association”, “we” or “us”). For privacy questions or requests, contact <a href="mailto:tncsoatvm@gmail.com">tncsoatvm@gmail.com</a>. Please do not email passwords, one-time codes, OAuth tokens or other authentication secrets.</p>
-
-<h2>2. Information we collect</h2>
-<p>Depending on the Portal features you use, information may include:</p>
-<ul>
-<li><strong>Account and identity details:</strong> Firebase/Google sign-in identifier, name and email address.</li>
-<li><strong>Membership and employment details:</strong> full name, mobile number, IFHRMS/CPS or employee identifier, date of birth, blood group, date of joining government service, designation, circle, residential address, membership number, association post, application and approval status.</li>
-<li><strong>Photographs and files:</strong> member profile photographs and documents you choose to submit through enabled Portal features.</li>
-<li><strong>Association activity:</strong> meeting RSVPs, member-community posts and replies, uploaded attachments, and records of administrative actions.</li>
-<li><strong>Finance records:</strong> manually entered contribution, receipt, expenditure, budget and approval information. The Portal does not provide a digital wallet, UPI payment facility, payment gateway, bank-account connection or automatic transfer of money.</li>
-<li><strong>Technical information:</strong> information needed to operate, secure and troubleshoot the Portal, such as request and error details. The exact server logging configuration may vary by deployment.</li>
-</ul>
-
-<h2>3. Why we use the information</h2>
-<ul>
-<li>To receive, verify, review and administer membership applications.</li>
-<li>To issue and manage digital membership cards and membership numbers.</li>
-<li>To display limited membership details when a QR verification link is used.</li>
-<li>To manage association posts, meetings, notices, member discussions and documents.</li>
-<li>To maintain contribution, expenditure, budget, receipt and approval records.</li>
-<li>To protect accounts, investigate misuse, maintain records and meet applicable legal or governance requirements.</li>
-<li>To respond to member support and privacy requests.</li>
-</ul>
-
-<h2>4. Digital ID and public QR verification</h2>
-<p>The public QR verification page is designed to return a limited set of fields: member name, designation, circle, membership card number and membership status. It is not intended to display a member’s date of birth, mobile number, email address, residential address, blood group or employee identifier. Do not share a QR verification link if you do not want others to check the limited information shown by that page.</p>
-
-<h2>5. How information is stored and protected</h2>
-<p>Membership profiles and related application records are stored in Google Firebase Authentication and Cloud Firestore for the configured Firebase project. The current application source describes member photographs as being stored on the Express application server under its data directory, with persistent server storage required. A photograph link is an unlisted link: anyone who obtains the exact link may be able to view that photograph. Keep such links private.</p>
-<p>The application source also describes a Google Drive workflow for the Knowledge Library. Google Drive use for other categories of files depends on separate module integration and configuration; this Policy does not claim that every document, photograph or attachment is currently stored in Drive. Storage arrangements can change as the Portal is updated.</p>
-<p>We use access controls and authentication mechanisms in the application and its supporting services. No internet transmission or storage system can be guaranteed to be completely secure. Members should protect their Google account and sign out of shared devices.</p>
-
-<h2>6. When information may be shared</h2>
-<p>We do not sell member personal information. Information may be accessible to authorised Association office-holders and personnel where needed for their assigned duties. Role-based access is intended to limit access to the information required for administration or finance responsibilities.</p>
-<p>We use service providers that support the Portal, including Google Firebase/Google sign-in and the hosting provider for the Express application. Information may be processed by those providers to deliver, secure and maintain their services, subject to their terms and privacy practices. We may also disclose information where required by applicable law or a valid legal process, or where necessary to protect the rights, safety and security of members or the Association.</p>
-
-<h2>7. Retention</h2>
-<p>We retain information for as long as reasonably necessary for membership administration, association governance, financial accountability, dispute handling, security and applicable legal requirements. Financial and official association records may need to be retained after a person’s membership ends. Retention periods and deletion procedures should be applied according to the Association’s approved record-retention schedule. Where information is no longer required, we will take reasonable steps to delete or de-identify it, subject to legal and operational constraints.</p>
-
-<h2>8. Your choices and requests</h2>
-<p>You may contact the Association to request access to, correction of, or deletion of personal information, or to ask a question about how it is used. We may need to verify your identity before acting. Some records may need to be retained for legal, financial, audit, membership-history or governance reasons. If processing is based on consent, you may ask to withdraw that consent; withdrawal does not affect processing already carried out and may affect your ability to use features that require the information.</p>
-
-<h2>9. Children</h2>
-<p>The Portal is designed for association members and their authorised office-holders, not for children to create independent accounts. If you believe a child’s personal information has been submitted improperly, contact the Association so it can be reviewed.</p>
-
-<h2>10. External services and links</h2>
-<p>The Portal may use or link to Google services and other external websites. Their handling of information is governed by their own privacy notices. Review those notices when using external services.</p>
-
-<h2>11. Changes to this Policy</h2>
-<p>We may update this Policy when the Portal, its features, service providers or applicable requirements change. The “Last updated” date above will be revised when a new version is published. Material changes may also be communicated through the Portal or association channels.</p>
-
-<h2>12. Contact</h2>
-<p>For privacy questions, correction or deletion requests, or concerns about the Portal, contact the Association at <a href="mailto:tncsoatvm@gmail.com">tncsoatvm@gmail.com</a>. Please include enough information for us to identify the relevant membership record, but do not send passwords, one-time codes or secret credentials.</p>
-<p class="muted"><strong>Publication note:</strong> This policy describes the application source and currently documented workflows. Before public launch, the Association should verify the contact mailbox, actual hosting provider and server log settings, record-retention schedule, and all active file-storage integrations, and obtain any legal review it considers necessary.</p>
-</main>
-<footer>© TNCSOA Thiruvannamalai District · Member Portal</footer>
-</body></html>
+  <header>
+    <h1>Tamil Nadu Co-operative Subordinate Officers Association</h1>
+    <p style="color:#e5eee8;margin:10px 0 0">Thiruvannamalai District</p>
+  </header>
+  <main>
+    <h2>Welcome to TNCSOA</h2>
+    <p>This is the official information page for the TNCSOA Thiruvannamalai District Member Portal, an association service for membership administration and member communication.</p>
+    <div class="links">
+      <a href="https://tncsoatvm.github.io/tncsoa-privacy-policy/privacy-policy.html">Privacy Policy</a>
+      <a class="secondary" href="mailto:tncsoatvm@gmail.com">Contact Association</a>
+    </div>
+    <p>For membership-related assistance, please contact the Association using the email address above.</p>
+  </main>
+  <footer>© TNCSOA Thiruvannamalai District</footer>
+</body>
+</html>
